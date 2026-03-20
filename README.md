@@ -23,6 +23,35 @@ Or trigger it explicitly:
 
 > "research-helper: survey recent work on efficient attention mechanisms for transformers"
 
+## Example session (The response templates may differ referring your backbone LLM used)
+
+```
+You: Do a literature review on efficient attention mechanisms for transformers.
+     My idea is a hybrid sparse-dense attention approach for long-context inference.
+(Or you can ask very specific questions to including your detailed idea, implementation, concepts, concerns, etc)
+
+OpenClaw: Got it. Suggested keywords:
+          - efficient attention transformers
+          - sparse attention long context
+          - linear attention approximation
+          - long-range sequence modeling
+          Papers to deep-analyze: 20? arXiv category: cs.LG + cs.CL?
+
+You: Yes, use those. 20 papers is fine.
+
+OpenClaw: Searching all sources... 142 found, 89 unique after dedup.
+          Scored all 89 papers. Selected 20 (8 direct overlap, 8 supporting, 4 foundational).
+
+          ⚠️ Closest Overlap Audit — top 10 by novelty risk:
+          1. BigBird (2020, 3.2k citations) — direct_overlap: 5
+          2. Longformer (2020, 5.1k citations) — direct_overlap: 5
+          ...
+
+OpenClaw: Done. Report saved to:
+          ~/literature-review-efficient-attention-transformers.md
+          ~/literature-review-efficient-attention-transformers.references.json
+```
+
 ## Output
 
 Every run saves two files:
